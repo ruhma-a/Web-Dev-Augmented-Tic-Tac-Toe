@@ -28,7 +28,8 @@ This project was bootstrapped with Create React App and is set up to deploy dire
 
 **To view the project locally:**
 1. Open your terminal.
-2. Run `npm start` to launch the game in your browser.
+2. Run `npm install` once to download the packages.
+3. Run `npm start` to launch the game in your browser.
 
 **To push updates to the live site:**
 1. Save your changes in `App.js` or `styles.css`.
